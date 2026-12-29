@@ -86,7 +86,7 @@ The project is a final assignment for the Software Engineering course (2026). It
 
 | Layer | Choice |
 | --- | --- |
-| Frontend | TBD |
+| Frontend | React |
 | Backend | TBD |
 | Database | TBD |
 | Deployment | TBD |
