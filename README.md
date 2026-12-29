@@ -2,6 +2,8 @@
 
 # NovaFlow
 
+![Tampilan](design\mockup\adminDashboardDark.png)
+
 **Campus organization management system.**
 Membership, activities, attendance, finance, archives, and reporting in one flow.
 
